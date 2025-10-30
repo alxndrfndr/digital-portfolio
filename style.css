@@ -1,0 +1,480 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    box-sizing: border-box;
+}
+
+html {
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+
+body {
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(to right, rgb(255,255,255), rgb(254,215,173));
+}
+
+/* ================= NAVIGATION ================= */
+nav {
+    width: 100%;
+    height: 10vh;
+    position: sticky;
+    top: 0;
+    background-color: white;
+    z-index: 100;
+}
+
+.nav-container {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.logo {
+    color: black;
+    font-size: 2rem;
+    font-weight: bolder;
+}
+
+.logo span {
+    color: rgb(109,67,0);
+    text-shadow: 0 0 10px rgb(109,67,0);
+}
+
+.hamburg, .cancel {
+    cursor: pointer;
+    position: absolute;
+    right: 15px;
+    top: 10px;
+    color: black;
+    font-size: 2rem;
+    display: none;
+}
+
+.nav-container .links {
+    display: flex;
+    gap: 3rem;
+    align-items: center;
+}
+
+.nav-container .links a {
+    position: relative;
+    font-size: 1.2rem;
+    color: black;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s linear;
+}
+
+.nav-container .links a::before {
+    position: absolute;
+    content: "";
+    bottom: -3px;
+    left: 0;
+    width: 0%;
+    height: 3px;
+    background-color: rgb(109,67,0);
+    transition: 0.2s linear;
+}
+
+.nav-container .links a:hover::before {
+    width: 100%;
+}
+
+.nav-container .links a:hover {
+    color: rgb(109,67,0);
+}
+
+.nav-container .contact-btn {
+    background-color: transparent;
+    padding: 5px 20px;
+    border-radius: 20px;
+    border: 2px solid rgb(109,67,0);
+    transition: 0.2s linear;
+}
+
+.nav-container .contact-btn a {
+    color: black;
+    transition: 0.3s linear;
+}
+
+.nav-container .contact-btn:hover, 
+.nav-container .contact-btn:hover a {
+    background-color: rgb(109,67,0);
+    color: white;
+}
+
+/* ================= DROPDOWN MENU ================= */
+.dropdown {
+    z-index: 200;
+    position: absolute;
+    top: 0;
+    transform: translateY(-500px);
+    width: 100%;
+    backdrop-filter: brightness(40%) blur(3px);
+    box-shadow: 0 0 20px black;
+    transition: 0.3s linear;
+}
+
+.dropdown .links a {
+    color: white;
+    display: flex;
+    justify-content: center;
+    padding: 15px 0;
+    text-decoration: none;
+    transition: 0.2s linear;
+}
+
+.dropdown .links a:hover {
+    background-color: rgb(109,67,0);
+}
+
+/* ================= HOME SECTION ================= */
+section#home {
+    width: 100%;
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+    background: linear-gradient(to right, #fff, #ffe4b5);
+}
+
+.main-container {
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.main-container .image {
+    width: 25%;
+    z-index: 1;
+}
+
+.main-container .image img {
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+}
+
+.main-container .content {
+    color: black;
+    width: 40%;
+    line-height: 1.6;
+}
+
+.content h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.content h1 span {
+    color: rgb(109,67,0);
+    text-shadow: 0 0 10px rgb(109,67,0);
+}
+
+.content p {
+    font-size: 1.2rem;
+    margin: 15px 0;
+    color: #333;
+}
+
+.social-links i {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 3rem;
+    height: 3rem;
+    background-color: transparent;
+    border: 0.2rem solid rgb(109,67,0);
+    border-radius: 50%;
+    color: rgb(109,67,0);
+    margin: 5px 10px;
+    font-size: 1.5rem;
+    transition: 0.2s linear;
+}
+
+.social-links i:hover {
+    scale: 1.2;
+    color: white;
+    background-color: rgb(109,67,0);
+    box-shadow: 0 0 10px rgb(109,67,0);
+}
+
+.content button {
+    width: 50%;
+    height: 6vh;
+    background-color: rgb(109,67,0);
+    color: white;
+    border: none;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.content button:hover {
+    scale: 1.1;
+    color: rgb(109,67,0);
+    border: 2px solid rgb(109,67,0);
+    background-color: transparent;
+    box-shadow: 0 0 20px rgb(109,67,0);
+}
+
+/* ================= GENERAL SECTIONS ================= */
+section {
+    width: 100%;
+    padding: 80px 10%;
+    background: linear-gradient(to right, #fff, #ffe4b5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.section-container {
+    text-align: center;
+    max-width: 900px;
+}
+
+.section-container h2 {
+    font-size: 2.5rem;
+    color: rgb(109,67,0);
+    margin-bottom: 30px;
+}
+
+.section-container p {
+    font-size: 1.1rem;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* ================= SKILLS ================= */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.skill-card {
+    background-color: white;
+    border: 2px solid rgb(109,67,0);
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.skill-card i {
+    font-size: 2.5rem;
+    color: rgb(109,67,0);
+    margin-bottom: 10px;
+}
+
+.skill-card:hover {
+    transform: scale(1.05);
+    background-color: rgb(109,67,0);
+    color: white;
+}
+
+/* ================= CERTIFICATES ================= */
+.certificates-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.cert-card {
+    background-color: white;
+    border: 2px solid rgb(109,67,0);
+    border-radius: 15px;
+    padding: 20px;
+    width: 250px;
+    transition: 0.3s;
+
+    /* FIX: make layout flexible & align button */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    height: 200px; /* keeps equal height */
+}
+
+.cert-card h3 {
+    margin-bottom: 15px;
+    color: rgb(109,67,0);
+    font-size: 1rem;
+    text-align: center;
+    word-wrap: break-word;
+}
+
+.cert-card a {
+    text-decoration: none;
+    color: white;
+    background-color: rgb(109,67,0);
+    padding: 8px 15px;
+    border-radius: 10px;
+    transition: 0.2s;
+    align-self: center; /* keeps button centered */
+}
+
+.cert-card a:hover {
+    background-color: #fff;
+    color: rgb(109,67,0);
+    border: 2px solid rgb(109,67,0);
+}
+
+/* ================= EDUCATION ================= */
+.education-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.edu-card {
+    background-color: white;
+    border: 2px solid rgb(109,67,0);
+    border-radius: 15px;
+    padding: 25px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.edu-card i {
+    font-size: 2.5rem;
+    color: rgb(109,67,0);
+    margin-bottom: 10px;
+}
+
+.edu-card h3 {
+    font-size: 1.2rem;
+    color: rgb(109,67,0);
+    margin-bottom: 8px;
+}
+
+.edu-card p {
+    font-size: 1rem;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.edu-card span {
+    font-weight: bold;
+    color: rgb(109,67,0);
+}
+
+.edu-card:hover {
+    transform: scale(1.05);
+    background-color: rgb(109,67,0);
+    color: white;
+}
+
+.edu-card:hover i,
+.edu-card:hover h3,
+.edu-card:hover span {
+    color: white;
+}
+
+/* ================= CONTACT ================= */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+    max-width: 500px;
+    margin: 40px auto 0;
+}
+
+form input, form textarea {
+    padding: 12px;
+    border: 2px solid rgb(109,67,0);
+    border-radius: 10px;
+    outline: none;
+    font-size: 1rem;
+}
+
+form button {
+    background-color: rgb(109,67,0);
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background-color: transparent;
+    color: rgb(109,67,0);
+    border: 2px solid rgb(109,67,0);
+    box-shadow: 0 0 20px rgb(109,67,0);
+}
+
+/* ================= MOBILE VIEW ================= */
+@media (max-width: 884px) {
+    body {
+        overflow-y: visible;
+    }
+
+    nav .logo {
+        position: absolute;
+        top: 16px;
+        left: 15px;
+        font-size: 1.5rem;
+    }
+
+    .main-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .nav-container .links {
+        display: none;
+    }
+
+    .hamburg, .cancel {
+        display: block;
+    }
+
+    .main-container .content {
+        width: 80%;
+    }
+
+    .main-container .image {
+        width: 80%;
+        margin-bottom: 20px;
+    }
+
+    .social-links i {
+        width: 2.5rem;
+        height: 2.5rem;
+        font-size: 1.5rem;
+    }
+
+    section#home {
+        flex-direction: column;
+        height: auto;
+        padding: 40px 20px;
+    }
+
+    .skills-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .cert-card {
+        width: 80%;
+        height: auto;
+    }
+}

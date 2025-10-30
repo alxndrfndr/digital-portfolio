@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+<body>
+    <!-- NAVIGATION -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo" data-aos="zoom-in" data-aos-duration="1000">
+                <span>Portfolio</span>
+            </div>
+            <div class="links">
+                <div class="link"><a href="#home">Home</a></div>
+                <div class="link"><a href="#about">About</a></div>
+                <div class="link"><a href="#skills">Skills</a></div>
+                <div class="link"><a href="#certificates">Certificates</a></div>
+                <div class="link"><a href="#education">Education</a></div>
+                <div class="link contact-btn"><a href="#contact">Contact Us</a></div>
+            </div>
+            <i class="fa-solid fa-bars hamburg" onclick="hamburg()"></i>
+        </div>
+
+        <!-- Dropdown for mobile -->
+        <div class="dropdown">
+            <div class="links">
+                <div class="link"><a href="#home">Home</a></div>
+                <div class="link"><a href="#about">About</a></div>
+                <div class="link"><a href="#skills">Skills</a></div>
+                <div class="link"><a href="#certificates">Certificates</a></div>
+                <div class="link"><a href="#education">Education</a></div>
+                <div class="link contact-btn"><a href="#contact">Contact Us</a></div>
+                <i class="fa-solid fa-xmark cancel" onclick="cancel()"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HOME SECTION -->
+    <section id="home">
+        <div class="main-container">
+            <div class="image" data-aos="zoom-in-right" data-aos-duration="2500">
+                <img src="self.png" alt="Profile Photo">
+            </div>
+            <div class="content">
+                <h1 data-aos="fade-left" data-aos-duration="1000">Hi! I'm <span>Alexandria Afundar</span></h1>
+                <p data-aos="fade-up" data-aos-duration="1000">
+                    A passionate student and aspiring Technical Sales professional who loves learning and connecting technology with people.
+                </p>
+                <div class="btn" data-aos="fade-up" data-aos-duration="1000">
+                    <a href="resume.pdf" download><button>Download Resume</button></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about">
+        <div class="section-container">
+            <h2 data-aos="fade-up">About Me</h2>
+            <p data-aos="fade-up" data-aos-delay="200">
+                Passionate about technology, communication, and creativity. 
+                I focus on connecting technical solutions with real needs through clear communication and problem-solving. 
+                I enjoy learning new tools and finding simple ways technology can make life easier and help people work better together.
+        </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills">
+        <div class="section-container">
+            <h2 data-aos="fade-up">Skills</h2>
+            <div class="skills-grid" data-aos="zoom-in">
+                <div class="skill-card"><i class="fa-solid fa-laptop-code"></i><p>Communication and Presentation Skills</p></div>
+                <div class="skill-card"><i class="fa-solid fa-chart-line"></i><p>Sales Strategy</p></div>
+                <div class="skill-card"><i class="fa-solid fa-comments"></i><p>Teamwork</p></div>
+                <div class="skill-card"><i class="fa-solid fa-lightbulb"></i><p>Problem Solving and Critical Thinking</p></div>
+                <div class="skill-card"><i class="fa-solid fa-people-group"></i><p>Time Management</p></div>
+                <div class="skill-card"><i class="fa-solid fa-file-word"></i><p>Familiarity with Microsoft Office and Google Workspace</p></div>
+                <div class="skill-card"><i class="fa-solid fa-arrows-rotate"></i><p>Adaptability</p></div>
+                <div class="skill-card"> <i class="fa-solid fa-code"></i><p>Basic Programming - Java, C#, HTML</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CERTIFICATES SECTION -->
+    <section id="certificates">
+        <div class="section-container">
+            <h2 data-aos="fade-up">Certificates</h2>
+            <div class="certificates-grid" data-aos="fade-up" data-aos-delay="200">
+                <div class="cert-card">
+                    <h3>Adapteach: Empowering Minds, Transforming Tech</h3>
+                    <a href="certificates/Adaptech.png" target="_blank">View Certificate</a>
+                </div>
+                <div class="cert-card">
+                    <h3>System Administration</h3>
+                    <a href="certificates/systemad.pdf" target="_blank">View Certificate</a>
+                </div>
+                <div class="cert-card">
+                    <h3>Java Fundamentals</h3>
+                    <a href="certificates/java.pdf" target="_blank">View Certificate</a>
+                </div>
+                <div class="cert-card">
+                    <h3>Skills to Succeed Academy</h3>
+                    <a href="certificates/s2s.pdf" target="_blank">View Certificate</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EDUCATION SECTION -->
+    <section id="education">
+        <div class="section-container">
+            <h2 data-aos="fade-up">Education</h2>
+            <div class="education-grid" data-aos="fade-up" data-aos-delay="200">
+                <div class="edu-card">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    <h3>STI College Caloocan</h3>
+                    <p>Bachelor of Science in Information Technology</p>
+                    <span>2022 - Present</span>
+                </div>
+                <div class="edu-card">
+                    <i class="fa-solid fa-school"></i>
+                    <h3>San Jose Academy</h3>
+                    <p>Senior High School – Accountancy, Business and Management (ABM)</p>
+                    <span>2020 - 2022</span>
+                </div>
+                <div class="edu-card">
+                    <i class="fa-solid fa-school-flag"></i>
+                    <h3>Navotas National High School</h3>
+                    <p>Junior High School</p>
+                    <p>With Honors</p>
+                    <span>2016 - 2020</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact">
+        <div class="section-container">
+            <h2 data-aos="fade-up">Contact Me</h2>
+            <p data-aos="fade-up" data-aos-delay="100">I'd love to connect! Feel free to reach out using the form below.</p>
+
+            <form action="mailto:youremail@gmail.com" method="post" enctype="text/plain" data-aos="zoom-in" data-aos-delay="200">
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- SCRIPTS -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init({offset: 0});
+    </script>
+    <script>
+        function hamburg(){
+            document.querySelector(".dropdown").style.transform = "translateY(0px)";
+        }
+        function cancel(){
+            document.querySelector(".dropdown").style.transform = "translateY(-500px)";
+        }
+    </script>
+</body>
+</html>
